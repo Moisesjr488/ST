@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestro Aniversario — Edición Hawkins</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Vidaloka:ital@0;1&family=Inter:wght@300;400;600&family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Upside Down flash overlay -->
+  <div class="upside-down-flash" id="upsideFlash"></div>
+
+  <!-- Progress bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Volver arriba">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- Overlays -->
+  <div class="grain"></div>
+  <div class="vignette"></div>
+  <div class="scanlines"></div>
+
+  <!-- Floating spores -->
+  <div class="spores" id="spores"></div>
+
+  <!-- ===================== INTRO CINEMATIC ===================== -->
+  <section class="intro" id="intro">
+    <video class="intro__video" id="introVideo" autoplay loop muted playsinline preload="auto">
+      <source src="video/intro-cgi.webm" type="video/webm">
+      <source src="video/intro-cgi.mp4" type="video/mp4">
+    </video>
+    <div class="intro__gradient"></div>
+    <div class="intro__chromatic"></div>
+
+    <div class="intro__content">
+      <p class="intro__eyebrow">Una transmisión desde Hawkins</p>
+      <h2 class="intro__title">Bienvenida a la Dimensión del Revés</h2>
+
+      <button class="intro__sound" id="soundToggle" aria-pressed="false">
+        <svg class="icon-muted" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M11 5 6 9H2v6h4l5 4V5z"/>
+          <line x1="23" y1="9" x2="17" y2="15"/>
+          <line x1="17" y1="9" x2="23" y2="15"/>
+        </svg>
+        <svg class="icon-unmuted" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M11 5 6 9H2v6h4l5 4V5z"/>
+          <path d="M15.5 8.5a5 5 0 010 7"/>
+          <path d="M18.5 5.5a9 9 0 010 13"/>
+        </svg>
+        <span class="intro__sound-label">Activar sonido</span>
+      </button>
+    </div>
+
+    <button class="intro__scroll" id="introScroll" aria-label="Continuar al sitio">
+      <span>Continuar</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </button>
+  </section>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero__sky">
+      <img src="images/image2.webp" alt="Cielo de Hawkins con los chicos en bicicleta" class="hero__bg">
+      <div class="hero__gradient"></div>
+    </div>
+    <div class="hero__bleeds"></div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow">Hawkins, Indiana — presente</p>
+      <h1 class="hero__title">
+        <span class="flicker">NUESTRO</span>
+        <span class="hero__title-bottom">ANIVERSARIO</span>
+      </h1>
+      <p class="hero__subtitle">
+        2 años de luces parpadeantes, waffles compartidos<br class="br-desktop">
+        y un portal que solo nosotros conocemos.
+      </p>
+      <button class="hero__scroll" id="scrollBtn" aria-label="Desplázate para comenzar">
+        <span>Entra al laboratorio</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== TRANSMISSION ===================== -->
+  <section class="transmission">
+    <div class="transmission__frame">
+      <div class="transmission__header">
+        <span class="rec-dot"></span>
+        TRANSMISIÓN EN VIVO — CANAL ELEVEN
+      </div>
+      <p class="transmission__text">
+        Hay cosas que no se explican con palabras normales. El amor que te tengo
+        es una de ellas. Así que, como siempre, lo vamos a explicar con
+        <span class="highlight">Stranger Things</span>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== VIDEO MESSAGE ===================== -->
+  <section class="video-message">
+    <div class="video-message__frame">
+      <div class="video-message__badge">
+        <span class="rec-dot"></span>
+        VHS — PRIVADO
+      </div>
+      <video class="video-message__media" autoplay loop muted playsinline preload="metadata" poster="images/image2.webp">
+        <source src="video/love-message.mp4" type="video/mp4">
+        <source src="video/love-message.webm" type="video/webm">
+      </video>
+      <div class="video-message__overlay">
+        <p class="video-message__caption">I love you so much, my little girl.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CHAPTER DIVIDER ===================== -->
+  <div class="chapter-divider">
+    <div class="chapter-divider__line"></div>
+    <span class="chapter-divider__label">Capítulo I — Los amores de Hawkins</span>
+    <div class="chapter-divider__line"></div>
+  </div>
+
+  <!-- ===================== COMPARISON CARDS ===================== -->
+  <section class="comparisons" aria-label="Comparaciones de amor">
+
+    <article class="card" data-card="1">
+      <div class="card__media">
+        <span class="card__number">01</span>
+        <img src="images/image8.webp" alt="Eleven sosteniendo cajas de waffles Eggo" loading="lazy">
+        <span class="card__tag">Eleven &amp; los Eggos</span>
+      </div>
+      <div class="card__body">
+        <span class="card__icon" aria-hidden="true">🧇</span>
+        <h2>Te amo como <span class="word-red">Eleven</span> ama los waffles</h2>
+        <p>Sin condiciones, sin medida y siempre pidiendo un poco más.</p>
+      </div>
+    </article>
+
+    <article class="card card--reverse" data-card="2">
+      <div class="card__media">
+        <span class="card__number">02</span>
+        <img src="images/image11.webp" alt="Alexei bebiendo un Icee" loading="lazy">
+        <span class="card__tag">Alexei &amp; el Icee</span>
+      </div>
+      <div class="card__body">
+        <span class="card__icon" aria-hidden="true">🧊</span>
+        <h2>Te amo como <span class="word-red">Alexei</span> ama el Icee</h2>
+        <p>Como ese primer sabor que te hace olvidar todo lo demás, hasta el final.</p>
+      </div>
+    </article>
+
+    <article class="card" data-card="3">
+      <div class="card__media">
+        <span class="card__number">03</span>
+        <img src="images/image14.webp" alt="Erica disfrutando un helado" loading="lazy">
+        <span class="card__tag">Erica &amp; el helado</span>
+      </div>
+      <div class="card__body">
+        <span class="card__icon" aria-hidden="true">🍨</span>
+        <h2>Te amo como <span class="word-red">Erica</span> ama el helado</h2>
+        <p>Con la misma certeza de quien sabe exactamente lo que quiere y no se conforma con menos.</p>
+      </div>
+    </article>
+
+    <article class="card card--reverse" data-card="4">
+      <div class="card__media">
+        <span class="card__number">04</span>
+        <img src="images/image17.webp" alt="Will disfrazado de mago para Dungeons and Dragons" loading="lazy">
+        <span class="card__tag">Will &amp; D&amp;D</span>
+      </div>
+      <div class="card__body">
+        <span class="card__icon" aria-hidden="true">🎲</span>
+        <h2>Te amo como <span class="word-red">Will</span> ama D&amp;D</h2>
+        <p>Como un mundo entero al que siempre quiero volver, sin importar cuántas veces lo hayamos jugado.</p>
+      </div>
+    </article>
+
+    <article class="card" data-card="5">
+      <div class="card__media">
+        <span class="card__number">05</span>
+        <img src="images/image20.webp" alt="Steve Harrington con los brazos cruzados" loading="lazy">
+        <span class="card__tag">Steve &amp; los «babys»</span>
+      </div>
+      <div class="card__body">
+        <span class="card__icon" aria-hidden="true">🛡️</span>
+        <h2>Te amo como <span class="word-red">Steve</span> ama a los babys</h2>
+        <p>Protegiéndote aunque no lo pidas, aunque te quejes, aunque finja que no me importa tanto.</p>
+      </div>
+    </article>
+
+    <article class="card card--reverse" data-card="6">
+      <div class="card__media">
+        <span class="card__number">06</span>
+        <img src="images/image23.webp" alt="Hopper cuidando de Eleven" loading="lazy">
+        <span class="card__tag">Hopper &amp; Eleven</span>
+      </div>
+      <div class="card__body">
+        <span class="card__icon" aria-hidden="true">🚪</span>
+        <h2>Te amo como <span class="word-red">Hopper</span> ama a Eleven</h2>
+        <p>Con ese amor protector que cruzaría dimensiones enteras solo para llegar a ti.</p>
+      </div>
+    </article>
+
+    <article class="card" data-card="7">
+      <div class="card__media">
+        <span class="card__number">07</span>
+        <img src="images/image26.webp" alt="Joyce Byers" loading="lazy">
+        <span class="card__tag">Joyce &amp; sus hijos</span>
+      </div>
+      <div class="card__body">
+        <span class="card__icon" aria-hidden="true">💡</span>
+        <h2>Te amo como <span class="word-red">Joyce</span> ama a sus hijos</h2>
+        <p>Aunque el mundo entero diga que estoy loco, no voy a dejar de buscarte, de cuidarte, de creer en ti.</p>
+      </div>
+    </article>
+
+    <article class="card card--reverse" data-card="8">
+      <div class="card__media">
+        <span class="card__number">08</span>
+        <img src="images/image29.webp" alt="Lucas y Max" loading="lazy">
+        <span class="card__tag">Lucas &amp; Max</span>
+      </div>
+      <div class="card__body">
+        <span class="card__icon" aria-hidden="true">🛹</span>
+        <h2>Te amo como <span class="word-red">Lucas</span> ama a Max</h2>
+        <p>Con paciencia, con risas, eligiéndote una y otra vez aunque las cosas se compliquen.</p>
+      </div>
+    </article>
+
+    <article class="card card--final" data-card="9">
+      <div class="card__media">
+        <span class="card__number">09</span>
+        <img src="images/image27.webp" alt="Lucas y Max caminando juntos" loading="lazy">
+        <span class="card__tag">Mike &amp; Eleven</span>
+      </div>
+      <div class="card__body">
+        <span class="card__icon" aria-hidden="true">📻</span>
+        <h2>Te amo tanto que te esperaría como <span class="word-red">Mike</span> a Eleven</h2>
+        <p>353 días, un año entero o el tiempo que sea necesario. Lo nuestro no se mide en calendarios.</p>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- ===================== LIGHTS DIVIDER ===================== -->
+  <div class="lights-divider" id="lightsDivider" aria-hidden="true"></div>
+
+  <!-- ===================== LETTER ===================== -->
+  <section class="letter">
+    <div class="letter__bg-glow"></div>
+    <div class="letter__tendrils"></div>
+
+    <div class="letter__container">
+      <div class="letter__photo">
+        <img src="images/image33.webp" alt="Cast de Stranger Things" loading="lazy">
+      </div>
+      <div class="letter__paper">
+        <p class="letter__stamp">02 AÑOS</p>
+        <p class="letter__text">
+          Mi niñaaaa hermosaaaa, te amooo muchísimo. Gracias por darme otro año más
+          a tu lado. Sé cuánto amas Stranger Things, y gracias a ti lo conocí.
+          ¿Recuerdas cuando decía que me iba a dar sueño y que no me gustaba?
+          Era broma — no te imaginas lo mucho que me gustó vivir momentos
+          inolvidables contigo viendo esta serie.
+        </p>
+        <p class="letter__text">
+          Quiero que sepas que cada vez que veo algo relacionado con ella, pienso
+          en ti. Por eso, este día quise recordar este momento maravilloso que
+          pasamos juntos.
+        </p>
+        <p class="letter__signature">
+          Te amo muchísimo.<br>
+          Feliz dos añitos de muchooo amor. 🖤
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__lights" id="footerLights"></div>
+    <p class="footer__quote">"Amigos no mienten."</p>
+    <p class="footer__credit">Hecho con luces, waffles y un poquito de la Dimensión del Revés — para ti.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
